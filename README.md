@@ -1,0 +1,1 @@
+# MPSDF-A-Multi-perspective-Score-driven-Multimodal-Fake-News-Detection-Network
